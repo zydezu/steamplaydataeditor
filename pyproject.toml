@@ -1,0 +1,13 @@
+[project]
+name = "steamplaydataeditor"
+version = "0.1.0"
+description = "A terminal UI for viewing and editing playtime data stored in localconfig.vdf"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "rich",
+    "vdf",
+]
+
+[tool.uv]
+package = false
